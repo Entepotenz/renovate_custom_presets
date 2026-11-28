@@ -19,5 +19,6 @@
             "at any time"
         ]
     },
-    "minimumReleaseAge": "5 days"
+    "minimumReleaseAge": "3 days",
+    "minimumReleaseAgeBehaviour": "timestamp-optional"
 }
